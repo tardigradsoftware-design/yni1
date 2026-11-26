@@ -29,8 +29,8 @@ export const VID_003: Storyboard = {
       keyword: 'SİGORTA', at: {w: 'sigorta', n: 2}, promise: 'Hayat sigortası parasını geri alma rehberi', promiseAt: {w: 'kredi', n: 3}}},
   ],
   mascot: [
-    {at: {w: 'mecburi', off: -0.1}, to: {w: 'krediyi', off: -0.15}, x: 72, y: 760, size: 210, pose: 'no', enter: 'pop', exit: 'pop', emote: {e: '?', at: {w: 'gösterse'}}},
-    {at: {w: 'alabilirsin'}, to: {w: 'yorumlara', off: -0.2}, x: 80, y: 1180, size: 230, pose: 'cheer', enter: 'drop', exit: 'sink', emote: {e: '₺', at: {w: 'alabilirsin', off: 0.3}}},
+    {at: {w: 'mecburi', off: -0.1}, to: {w: 'krediyi', off: -0.15}, x: 560, y: 170, size: 200, pose: 'no', enter: 'pop', exit: 'pop', emote: {e: '?', at: {w: 'gösterse'}}},
+    {at: {w: 'alabilirsin'}, to: {w: 'yorumlara', off: -0.2}, x: 560, y: 1190, size: 220, pose: 'cheer', enter: 'drop', exit: 'sink', emote: {e: '₺', at: {w: 'alabilirsin', off: 0.3}}},
     {at: {w: 'parasını'}, to: 30, x: 90, y: 1180, size: 240, pose: 'wave', enter: 'slideL', exit: 'none'},
   ],
   sfx: [

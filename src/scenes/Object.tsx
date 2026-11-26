@@ -25,7 +25,7 @@ export const ObjectHero: SceneFC<ObjectP> = ({ctx, p}) => {
   const e = spr(f, ctx.s0 + 2, 'heavy');
   const float = Math.sin(f / 22) * 10;
   const rx = interpolate(e, [0, 1], [p.enterFrom === 'above' ? -35 : 40, 6]);
-  const ry = p.enterFrom === 'spin' ? interpolate(e, [0, 1], [-160, -8]) : interpolate(f, [ctx.s0, ctx.end], [-10, 8]);
+  const ry = p.enterFrom === 'spin' ? interpolate(e, [0, 1], [-70, -8]) : interpolate(f, [ctx.s0, ctx.end], [-10, 8]);
   const ty = interpolate(e, [0, 1], [p.enterFrom === 'above' ? -500 : 520, 0]);
   const objY = p.objY ?? 980;
   const k = p.object.kind, op = p.object.props ?? {};
@@ -51,7 +51,7 @@ export const ObjectHero: SceneFC<ObjectP> = ({ctx, p}) => {
       </Layer>
       <Layer depth={1}>
         <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', top: objY - 960, perspective: 1600}}>
-          <div style={{transform: `translateY(${ty + float}px) translateX(${jolt}px) rotateX(${rx}deg) rotateY(${ry}deg)`, transformStyle: 'preserve-3d'}}>{obj}</div>
+          <div style={{transform: `translateY(${ty + float}px) translateX(${jolt}px) rotateX(${rx}deg) rotateY(${ry}deg)`}}>{obj}</div>
         </AbsoluteFill>
         {imp > 0 && <Shockwave at={imp} x={540} y={objY} color={C.red} size={1100} />}
       </Layer>

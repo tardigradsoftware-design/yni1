@@ -38,6 +38,12 @@ def main(path, audio=None, every=0.5):
         I = float(I[-1]) if I else None; tp = float(tp[-1]) if tp else None
         ok('loudness -20..-12 LUFS', I is not None and -20 <= I <= -12, f'{I} LUFS')
         ok('true peak < -0.5 dBTP', tp is not None and tp < -0.5, f'{tp} dBTP')
+    # tek karelik titreme (render/kompozit hatası): kare k, k-1 ve k+1'den çok farklı ama komşular birbirine benzer
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-vf', 'scale=54:96,format=gray', '-f', 'rawvideo', '-'], capture_output=True).stdout
+    fa = np.frombuffer(raw, np.uint8).reshape(-1, 96, 54).astype(np.float32)
+    d1 = np.abs(fa[1:-1] - fa[:-2]).mean((1, 2)); d2 = np.abs(fa[1:-1] - fa[2:]).mean((1, 2)); d3 = np.abs(fa[2:] - fa[:-2]).mean((1, 2))
+    spikes = (np.where((d1 > 6) & (d2 > 6) & (d3 < d1 * 0.4))[0] + 1).tolist()
+    ok('tek-kare titreme yok', not spikes, str(spikes[:15]))
     # kare örnekleme
     tmp = os.path.join(os.path.dirname(path) or '.', '_qa_' + os.path.basename(path))
     os.makedirs(tmp, exist_ok=True)

@@ -48,19 +48,19 @@ const WhipPan: React.FC<P> = ({p, dir, children}) => {
   );
 };
 
-const Shutter: React.FC<P> = ({p, dir, children, color = C.ink}) => {
+const Shutter: React.FC<P> = ({p, dir, children, color = C.red}) => {
   if (dir === 'exiting') return <AbsoluteFill>{children}</AbsoluteFill>;
   const n = 6;
   return (
     <AbsoluteFill>
       {Array.from({length: n}).map((_, i) => {
-        const q = Math.min(1, Math.max(0, (p - i * 0.06) / (1 - n * 0.06)));
+        const q = Math.min(1, Math.max(0, (p - i * 0.035) / (1 - n * 0.035)));
         const e = E.inOut(q);
         const top = (i / n) * 100, h = 100 / n;
         return (
           <React.Fragment key={i}>
             <AbsoluteFill style={{clipPath: `inset(${top}% ${100 - e * 100}% ${100 - top - h}% 0%)`}}>{children}</AbsoluteFill>
-            <AbsoluteFill style={{clipPath: `inset(${top}% ${100 - Math.min(100, e * 100 + 6)}% ${100 - top - h}% ${e * 100}%)`, background: color}} />
+            {e > 0 && e < 1 && <AbsoluteFill style={{clipPath: `inset(${top}% ${100 - Math.min(100, e * 100 + 2.5)}% ${100 - top - h}% ${e * 100}%)`, background: color}} />}
           </React.Fragment>
         );
       })}
