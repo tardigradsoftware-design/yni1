@@ -1,0 +1,268 @@
+{
+ "id": "VID_003",
+ "duration": 22.32,
+ "segments": [
+  [
+   0.33,
+   4.47
+  ],
+  [
+   4.8,
+   6.65
+  ],
+  [
+   7.18,
+   9.32
+  ],
+  [
+   9.62,
+   13.75
+  ],
+  [
+   13.91,
+   15.92
+  ],
+  [
+   16.58,
+   18.08
+  ],
+  [
+   18.4,
+   21.96
+  ]
+ ],
+ "words": [
+  {
+   "w": "Bankadan",
+   "start": 0.33,
+   "end": 0.92
+  },
+  {
+   "w": "kredi",
+   "start": 0.92,
+   "end": 1.26
+  },
+  {
+   "w": "çekerken",
+   "start": 1.26,
+   "end": 1.66
+  },
+  {
+   "w": "kesilen",
+   "start": 1.66,
+   "end": 2.31
+  },
+  {
+   "w": "o",
+   "start": 2.31,
+   "end": 2.37
+  },
+  {
+   "w": "binlerce",
+   "start": 2.37,
+   "end": 3.0
+  },
+  {
+   "w": "liralık",
+   "start": 3.0,
+   "end": 3.48
+  },
+  {
+   "w": "hayat",
+   "start": 3.48,
+   "end": 3.79
+  },
+  {
+   "w": "sigortası",
+   "start": 3.79,
+   "end": 4.47
+  },
+  {
+   "w": "aslında",
+   "start": 4.8,
+   "end": 5.27
+  },
+  {
+   "w": "yasal",
+   "start": 5.27,
+   "end": 5.47
+  },
+  {
+   "w": "olarak",
+   "start": 5.47,
+   "end": 5.91
+  },
+  {
+   "w": "zorunlu",
+   "start": 5.91,
+   "end": 6.41
+  },
+  {
+   "w": "değil.",
+   "start": 6.41,
+   "end": 6.65
+  },
+  {
+   "w": "Banka",
+   "start": 7.18,
+   "end": 7.45
+  },
+  {
+   "w": "sana",
+   "start": 7.45,
+   "end": 7.89
+  },
+  {
+   "w": "mecburi",
+   "start": 7.89,
+   "end": 8.27
+  },
+  {
+   "w": "gibi",
+   "start": 8.27,
+   "end": 8.65
+  },
+  {
+   "w": "gösterse",
+   "start": 8.65,
+   "end": 9.19
+  },
+  {
+   "w": "de",
+   "start": 9.19,
+   "end": 9.32
+  },
+  {
+   "w": "krediyi",
+   "start": 9.62,
+   "end": 10.05
+  },
+  {
+   "w": "aldıktan",
+   "start": 10.05,
+   "end": 10.63
+  },
+  {
+   "w": "sonra",
+   "start": 10.63,
+   "end": 10.84
+  },
+  {
+   "w": "şubeye",
+   "start": 10.84,
+   "end": 11.26
+  },
+  {
+   "w": "bile",
+   "start": 11.26,
+   "end": 11.54
+  },
+  {
+   "w": "gitmeden",
+   "start": 11.54,
+   "end": 12.03
+  },
+  {
+   "w": "poliçeyi",
+   "start": 12.03,
+   "end": 12.76
+  },
+  {
+   "w": "iptal",
+   "start": 12.76,
+   "end": 13.07
+  },
+  {
+   "w": "edip",
+   "start": 13.07,
+   "end": 13.28
+  },
+  {
+   "w": "paranı",
+   "start": 13.28,
+   "end": 13.75
+  },
+  {
+   "w": "kuruşu",
+   "start": 13.91,
+   "end": 14.32
+  },
+  {
+   "w": "kuruşuna",
+   "start": 14.32,
+   "end": 14.95
+  },
+  {
+   "w": "geri",
+   "start": 14.95,
+   "end": 15.19
+  },
+  {
+   "w": "alabilirsin.",
+   "start": 15.19,
+   "end": 15.92
+  },
+  {
+   "w": "Yorumlara",
+   "start": 16.58,
+   "end": 17.24
+  },
+  {
+   "w": "SİGORTA",
+   "start": 17.24,
+   "end": 17.85
+  },
+  {
+   "w": "yaz,",
+   "start": 17.85,
+   "end": 18.08
+  },
+  {
+   "w": "kredi",
+   "start": 18.4,
+   "end": 18.73
+  },
+  {
+   "w": "hayat",
+   "start": 18.73,
+   "end": 18.98
+  },
+  {
+   "w": "sigortası",
+   "start": 18.98,
+   "end": 19.56
+  },
+  {
+   "w": "parasını",
+   "start": 19.56,
+   "end": 20.05
+  },
+  {
+   "w": "geri",
+   "start": 20.05,
+   "end": 20.29
+  },
+  {
+   "w": "alma",
+   "start": 20.29,
+   "end": 20.55
+  },
+  {
+   "w": "rehberini",
+   "start": 20.55,
+   "end": 21.14
+  },
+  {
+   "w": "hemen",
+   "start": 21.14,
+   "end": 21.46
+  },
+  {
+   "w": "göndereyim.",
+   "start": 21.46,
+   "end": 21.96
+  }
+ ],
+ "rate_syll_per_s": 6.7,
+ "method": "syllable-weighted DP over energy dips + valley snapping (approximate, no ASR model)"
+}

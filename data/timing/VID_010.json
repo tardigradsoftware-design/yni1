@@ -1,0 +1,243 @@
+{
+ "id": "VID_010",
+ "duration": 19.48,
+ "segments": [
+  [
+   0.28,
+   3.2
+  ],
+  [
+   3.42,
+   8.42
+  ],
+  [
+   8.73,
+   11.03
+  ],
+  [
+   11.24,
+   14.41
+  ],
+  [
+   14.71,
+   15.4
+  ],
+  [
+   15.55,
+   16.12
+  ],
+  [
+   16.37,
+   19.13
+  ]
+ ],
+ "words": [
+  {
+   "w": "Adına",
+   "start": 0.28,
+   "end": 0.82
+  },
+  {
+   "w": "kayıtlı",
+   "start": 0.82,
+   "end": 1.26
+  },
+  {
+   "w": "tapulu",
+   "start": 1.26,
+   "end": 1.75
+  },
+  {
+   "w": "bir",
+   "start": 1.75,
+   "end": 1.86
+  },
+  {
+   "w": "evin",
+   "start": 1.86,
+   "end": 2.28
+  },
+  {
+   "w": "veya",
+   "start": 2.28,
+   "end": 2.56
+  },
+  {
+   "w": "arsan",
+   "start": 2.56,
+   "end": 2.93
+  },
+  {
+   "w": "varsa,",
+   "start": 2.93,
+   "end": 3.2
+  },
+  {
+   "w": "sahte",
+   "start": 3.42,
+   "end": 3.75
+  },
+  {
+   "w": "vekaletle",
+   "start": 3.75,
+   "end": 4.37
+  },
+  {
+   "w": "habersiz",
+   "start": 4.37,
+   "end": 4.73
+  },
+  {
+   "w": "satış",
+   "start": 4.73,
+   "end": 5.17
+  },
+  {
+   "w": "dolandırıcılığına",
+   "start": 5.17,
+   "end": 6.36
+  },
+  {
+   "w": "karşı",
+   "start": 6.36,
+   "end": 6.56
+  },
+  {
+   "w": "bir",
+   "start": 6.56,
+   "end": 6.83
+  },
+  {
+   "w": "dakikada",
+   "start": 6.83,
+   "end": 7.31
+  },
+  {
+   "w": "kilit",
+   "start": 7.31,
+   "end": 7.59
+  },
+  {
+   "w": "vurabilirsin.",
+   "start": 7.59,
+   "end": 8.42
+  },
+  {
+   "w": "Web",
+   "start": 8.73,
+   "end": 8.89
+  },
+  {
+   "w": "Tapu’daki",
+   "start": 8.89,
+   "end": 9.56
+  },
+  {
+   "w": "bu",
+   "start": 9.56,
+   "end": 9.78
+  },
+  {
+   "w": "tek",
+   "start": 9.78,
+   "end": 9.85
+  },
+  {
+   "w": "ayarı",
+   "start": 9.85,
+   "end": 10.41
+  },
+  {
+   "w": "açtığında",
+   "start": 10.41,
+   "end": 11.03
+  },
+  {
+   "w": "senin",
+   "start": 11.24,
+   "end": 11.61
+  },
+  {
+   "w": "SMS",
+   "start": 11.61,
+   "end": 12.05
+  },
+  {
+   "w": "onayın",
+   "start": 12.05,
+   "end": 12.46
+  },
+  {
+   "w": "olmadan",
+   "start": 12.46,
+   "end": 12.91
+  },
+  {
+   "w": "kimse",
+   "start": 12.91,
+   "end": 13.16
+  },
+  {
+   "w": "mülküne",
+   "start": 13.16,
+   "end": 13.65
+  },
+  {
+   "w": "dokunamıyor.",
+   "start": 13.65,
+   "end": 14.41
+  },
+  {
+   "w": "Yorumlara",
+   "start": 14.71,
+   "end": 15.4
+  },
+  {
+   "w": "TAPU",
+   "start": 15.55,
+   "end": 15.87
+  },
+  {
+   "w": "yaz,",
+   "start": 15.87,
+   "end": 16.12
+  },
+  {
+   "w": "tapu",
+   "start": 16.37,
+   "end": 16.65
+  },
+  {
+   "w": "güvenlik",
+   "start": 16.65,
+   "end": 17.06
+  },
+  {
+   "w": "kilidini",
+   "start": 17.06,
+   "end": 17.47
+  },
+  {
+   "w": "açma",
+   "start": 17.47,
+   "end": 17.78
+  },
+  {
+   "w": "rehberini",
+   "start": 17.78,
+   "end": 18.32
+  },
+  {
+   "w": "hemen",
+   "start": 18.32,
+   "end": 18.53
+  },
+  {
+   "w": "göndereyim.",
+   "start": 18.53,
+   "end": 19.13
+  }
+ ],
+ "rate_syll_per_s": 6.76,
+ "method": "syllable-weighted DP over energy dips + valley snapping (approximate, no ASR model)"
+}

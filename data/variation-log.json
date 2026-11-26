@@ -1,0 +1,141 @@
+[
+ {
+  "id": "VID_001",
+  "opening": "kinetic",
+  "tone0": "dark",
+  "scenes": [
+   "kinetic",
+   "object",
+   "checklist",
+   "money",
+   "cta",
+   "phone"
+  ],
+  "transitions": [
+   "cut",
+   "splitOpen",
+   "iris",
+   "bandWipe",
+   "shutter",
+   "splitOpen"
+  ],
+  "cameras": [
+   "pushIn",
+   "driftL",
+   "driftR",
+   "pushIn",
+   "still",
+   "pullOut"
+  ],
+  "mascotPoses": [
+   "shrug",
+   "present",
+   "worry",
+   "cheer",
+   "pointR"
+  ]
+ },
+ {
+  "id": "VID_003",
+  "opening": "object",
+  "tone0": "dark",
+  "scenes": [
+   "object",
+   "quote",
+   "versus",
+   "checklist",
+   "money",
+   "cta"
+  ],
+  "transitions": [
+   "cut",
+   "iris",
+   "bandWipe",
+   "shutter",
+   "splitOpen",
+   "shutter"
+  ],
+  "cameras": [
+   "pushIn",
+   "orbit",
+   "driftL",
+   "driftR",
+   "riseUp",
+   "pushIn"
+  ],
+  "mascotPoses": [
+   "no",
+   "cheer",
+   "wave"
+  ]
+ },
+ {
+  "id": "VID_010",
+  "opening": "object",
+  "tone0": "light",
+  "scenes": [
+   "object",
+   "doc",
+   "lock",
+   "phone",
+   "kinetic",
+   "cta"
+  ],
+  "transitions": [
+   "cut",
+   "iris",
+   "splitOpen",
+   "bandWipe",
+   "shutter",
+   "bandWipe"
+  ],
+  "cameras": [
+   "riseUp",
+   "pushIn",
+   "riseUp",
+   "driftR",
+   "pushIn",
+   "still"
+  ],
+  "mascotPoses": [
+   "worry",
+   "cheer",
+   "nod",
+   "holdUp"
+  ]
+ },
+ {
+  "id": "VID_013",
+  "opening": "kinetic",
+  "tone0": "dark",
+  "scenes": [
+   "kinetic",
+   "quote",
+   "bigNumber",
+   "object",
+   "object",
+   "cta"
+  ],
+  "transitions": [
+   "cut",
+   "iris",
+   "shutter",
+   "bandWipe",
+   "splitOpen",
+   "iris"
+  ],
+  "cameras": [
+   "pushIn",
+   "driftL",
+   "pushIn",
+   "driftR",
+   "pullOut",
+   "pushIn"
+  ],
+  "mascotPoses": [
+   "no",
+   "present",
+   "cheer"
+  ]
+ }
+]

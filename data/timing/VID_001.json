@@ -1,0 +1,279 @@
+{
+ "id": "VID_001",
+ "duration": 24.4,
+ "segments": [
+  [
+   0.29,
+   3.5
+  ],
+  [
+   3.78,
+   6.35
+  ],
+  [
+   6.69,
+   8.01
+  ],
+  [
+   8.13,
+   9.62
+  ],
+  [
+   9.86,
+   12.43
+  ],
+  [
+   12.66,
+   15.22
+  ],
+  [
+   15.37,
+   16.08
+  ],
+  [
+   16.4,
+   17.18
+  ],
+  [
+   17.33,
+   17.89
+  ],
+  [
+   18.18,
+   21.5
+  ],
+  [
+   21.69,
+   24.06
+  ]
+ ],
+ "words": [
+  {
+   "w": "e-Devlet'te",
+   "start": 0.29,
+   "end": 0.9
+  },
+  {
+   "w": "adına",
+   "start": 0.9,
+   "end": 1.29
+  },
+  {
+   "w": "birikmiş",
+   "start": 1.29,
+   "end": 1.76
+  },
+  {
+   "w": "ama",
+   "start": 1.76,
+   "end": 2.2
+  },
+  {
+   "w": "haberin",
+   "start": 2.2,
+   "end": 2.54
+  },
+  {
+   "w": "bile",
+   "start": 2.54,
+   "end": 2.9
+  },
+  {
+   "w": "olmadığı,",
+   "start": 2.9,
+   "end": 3.5
+  },
+  {
+   "w": "devletin",
+   "start": 3.78,
+   "end": 4.11
+  },
+  {
+   "w": "sana",
+   "start": 4.11,
+   "end": 4.5
+  },
+  {
+   "w": "ödemeyi",
+   "start": 4.5,
+   "end": 4.98
+  },
+  {
+   "w": "beklediği",
+   "start": 4.98,
+   "end": 5.45
+  },
+  {
+   "w": "bir",
+   "start": 5.45,
+   "end": 5.64
+  },
+  {
+   "w": "para",
+   "start": 5.64,
+   "end": 5.81
+  },
+  {
+   "w": "olabilir.",
+   "start": 5.81,
+   "end": 6.35
+  },
+  {
+   "w": "Sağlık",
+   "start": 6.69,
+   "end": 7.12
+  },
+  {
+   "w": "iadeleri,",
+   "start": 7.12,
+   "end": 8.01
+  },
+  {
+   "w": "eski",
+   "start": 8.13,
+   "end": 8.35
+  },
+  {
+   "w": "sigorta",
+   "start": 8.35,
+   "end": 8.81
+  },
+  {
+   "w": "alacakları",
+   "start": 8.81,
+   "end": 9.62
+  },
+  {
+   "w": "veya",
+   "start": 9.86,
+   "end": 10.18
+  },
+  {
+   "w": "unutulan",
+   "start": 10.18,
+   "end": 10.71
+  },
+  {
+   "w": "otomatik",
+   "start": 10.71,
+   "end": 11.16
+  },
+  {
+   "w": "emeklilik",
+   "start": 11.16,
+   "end": 11.75
+  },
+  {
+   "w": "kesintileri",
+   "start": 11.75,
+   "end": 12.43
+  },
+  {
+   "w": "zamanında",
+   "start": 12.66,
+   "end": 13.26
+  },
+  {
+   "w": "çekilmezse",
+   "start": 13.26,
+   "end": 13.85
+  },
+  {
+   "w": "zamanaşımına",
+   "start": 13.85,
+   "end": 14.83
+  },
+  {
+   "w": "uğrayıp",
+   "start": 14.83,
+   "end": 15.22
+  },
+  {
+   "w": "devlete",
+   "start": 15.37,
+   "end": 15.65
+  },
+  {
+   "w": "geçiyor.",
+   "start": 15.65,
+   "end": 16.08
+  },
+  {
+   "w": "Yorumlara",
+   "start": 16.4,
+   "end": 17.18
+  },
+  {
+   "w": "PARA",
+   "start": 17.33,
+   "end": 17.67
+  },
+  {
+   "w": "yaz,",
+   "start": 17.67,
+   "end": 17.89
+  },
+  {
+   "w": "e-Devlet'ten",
+   "start": 18.18,
+   "end": 18.69
+  },
+  {
+   "w": "unutulan",
+   "start": 18.69,
+   "end": 19.36
+  },
+  {
+   "w": "paralarını",
+   "start": 19.36,
+   "end": 19.99
+  },
+  {
+   "w": "saniyeler",
+   "start": 19.99,
+   "end": 20.55
+  },
+  {
+   "w": "içinde",
+   "start": 20.55,
+   "end": 20.93
+  },
+  {
+   "w": "sorgulama",
+   "start": 20.93,
+   "end": 21.5
+  },
+  {
+   "w": "ve",
+   "start": 21.69,
+   "end": 21.83
+  },
+  {
+   "w": "hesabına",
+   "start": 21.83,
+   "end": 22.37
+  },
+  {
+   "w": "çekme",
+   "start": 22.37,
+   "end": 22.58
+  },
+  {
+   "w": "rehberini",
+   "start": 22.58,
+   "end": 23.25
+  },
+  {
+   "w": "hemen",
+   "start": 23.25,
+   "end": 23.41
+  },
+  {
+   "w": "göndereyim.",
+   "start": 23.41,
+   "end": 24.06
+  }
+ ],
+ "rate_syll_per_s": 7.06,
+ "method": "syllable-weighted DP over energy dips + valley snapping (approximate, no ASR model)"
+}
