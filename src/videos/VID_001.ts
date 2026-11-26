@@ -35,7 +35,6 @@ export const VID_001: Storyboard = {
   ],
   mascot: [
     {at: {w: 'birikmiş', off: 0.1}, to: {w: 'devletin', off: -0.15}, x: 390, y: 1130, size: 300, pose: 'shrug', enter: 'drop', exit: 'sink', emote: {e: '?', at: {w: 'haberin'}}},
-    {at: {w: 'beklediği'}, to: {w: 'sağlık', off: -0.15}, x: 80, y: 1200, size: 230, pose: 'present', enter: 'slideL', exit: 'slideL'},
     {at: {w: 'zamanaşımına'}, to: {w: 'yorumlara', off: -0.2}, x: 80, y: 1210, size: 230, pose: 'worry', enter: 'peekB', exit: 'sink', emote: {e: '!', at: {w: 'devlete'}}},
     {at: {w: 'para', n: 2, off: 0.2}, to: {w: 'saniyeler', off: -0.15}, x: 90, y: 1250, size: 240, pose: 'cheer', enter: 'peekB', exit: 'sink'},
     {at: {w: 'sorgulama', off: -0.3}, to: 30, x: 40, y: 1200, size: 210, pose: 'pointR', enter: 'slideL', exit: 'none', emote: {e: '✓', at: {w: 'hesabına'}}},
