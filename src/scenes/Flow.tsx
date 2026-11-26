@@ -204,7 +204,7 @@ export const LockResolve: SceneFC<LockP> = ({ctx, p}) => {
       </Layer>
       <Layer depth={1}>
         <Shockwave at={c + 2} x={540} y={930} color={C.red} size={1000} width={16} />
-        <div style={{position: 'absolute', left: 540 - 190, top: 700, transform: `scale(${e}) translateY(${(1 - e) * 200}px)`}}><Padlock size={380} closeAt={c} /></div>
+        <div style={{position: 'absolute', left: 540 - 190, top: 700, transform: `scale(${e}) translateY(${(1 - e) * 200}px)`}}><Padlock size={380} closeAt={c} color={ctx.tone === 'light' ? C.ink : C.paper} /></div>
       </Layer>
       <Layer depth={1.2}>
         <div style={{position: 'absolute', left: SAFE.x, right: SAFE.x, top: 260, textAlign: 'center'}}>

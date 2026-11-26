@@ -5,9 +5,9 @@ import {C} from '../../brand/tokens';
 export const Phone: React.FC<{w?: number; children: React.ReactNode; tilt?: number; rotY?: number; screen?: string}> = ({w = 560, children, tilt = 0, rotY = 0, screen = '#FBF8F2'}) => {
   const h = w * 2.05;
   return (
-    <div style={{perspective: 1800}}>
+    <div>
       <div style={{position: 'relative', width: w, height: h, borderRadius: w * 0.14, background: '#0D0E12', padding: w * 0.035, boxSizing: 'border-box',
-        transform: `rotate(${tilt}deg) rotateY(${rotY}deg)`, boxShadow: '0 60px 120px rgba(0,0,0,0.45), inset 0 0 0 3px #2C2F38'}}>
+        transform: `rotate(${tilt}deg) skewY(${rotY * 0.22}deg) scaleX(${Math.cos((rotY * Math.PI) / 180)})`, boxShadow: '0 60px 120px rgba(0,0,0,0.45), inset 0 0 0 3px #2C2F38'}}>
         <div style={{position: 'relative', width: '100%', height: '100%', borderRadius: w * 0.11, background: screen, overflow: 'hidden'}}>
           <div style={{position: 'absolute', top: w * 0.03, left: '50%', width: w * 0.28, height: w * 0.07, marginLeft: -w * 0.14, borderRadius: 99, background: '#0D0E12', zIndex: 5}} />
           {children}

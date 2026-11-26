@@ -1,21 +1,15 @@
 import React from 'react';
-import {AbsoluteFill, useCurrentFrame, interpolate} from 'remotion';
+import {AbsoluteFill, useCurrentFrame, interpolate, Img, staticFile} from 'remotion';
 import {noise2D} from '@remotion/noise';
 import {prog, E, hash} from './time';
 
-/** Film grenı: feTurbulence, her 2 karede tohum değişir (deterministik) */
+/** Film greni: önceden üretilmiş 6 gürültü dokusu, her 2 karede değişir (SVG filtresi yerine — kompozit hatası ve maliyet yok) */
 export const Grain: React.FC<{opacity?: number}> = ({opacity = 0.07}) => {
   const f = useCurrentFrame();
-  const seed = Math.floor(f / 2) % 97;
+  const i = Math.floor(f / 2) % 6;
   return (
     <AbsoluteFill style={{pointerEvents: 'none', opacity, mixBlendMode: 'overlay'}}>
-      <svg width="100%" height="100%">
-        <filter id={`g${seed}`}>
-          <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed={seed} stitchTiles="stitch" />
-          <feColorMatrix type="saturate" values="0" />
-        </filter>
-        <rect width="100%" height="100%" filter={`url(#g${seed})`} />
-      </svg>
+      <Img src={staticFile(`tex/grain${i}.png`)} style={{width: '100%', height: '100%'}} />
     </AbsoluteFill>
   );
 };

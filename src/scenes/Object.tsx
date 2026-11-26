@@ -50,8 +50,8 @@ export const ObjectHero: SceneFC<ObjectP> = ({ctx, p}) => {
         <div style={{position: 'absolute', left: 540 - 300, top: objY + 300, width: 600, height: 80, borderRadius: '50%', background: 'rgba(0,0,0,0.35)', filter: 'blur(30px)', opacity: e * (1 - float / 60)}} />
       </Layer>
       <Layer depth={1}>
-        <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', top: objY - 960, perspective: 1600}}>
-          <div style={{transform: `translateY(${ty + float}px) translateX(${jolt}px) rotateX(${rx}deg) rotateY(${ry}deg)`}}>{obj}</div>
+        <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', top: objY - 960}}>
+          <div style={{transform: `translateY(${ty + float}px) translateX(${jolt}px) skewY(${-ry * 0.18}deg) scale(${Math.max(0.15, Math.cos((ry * Math.PI) / 180))}, ${Math.max(0.2, Math.cos((rx * Math.PI) / 180))})`}}>{obj}</div>
         </AbsoluteFill>
         {imp > 0 && <Shockwave at={imp} x={540} y={objY} color={C.red} size={1100} />}
       </Layer>

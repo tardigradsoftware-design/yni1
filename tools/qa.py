@@ -36,7 +36,7 @@ def main(path, audio=None, every=0.5):
         lo = sh('ffmpeg', '-i', path, '-af', 'ebur128=peak=true', '-vn', '-f', 'null', '-').stderr
         I = re.findall(r'I:\s+(-?[\d.]+) LUFS', lo); tp = re.findall(r'Peak:\s+(-?[\d.]+) dBFS', lo)
         I = float(I[-1]) if I else None; tp = float(tp[-1]) if tp else None
-        ok('loudness -20..-12 LUFS', I is not None and -20 <= I <= -12, f'{I} LUFS')
+        ok('loudness -16..-12 LUFS', I is not None and -16 <= I <= -12, f'{I} LUFS')
         ok('true peak < -0.5 dBTP', tp is not None and tp < -0.5, f'{tp} dBTP')
     # tek karelik titreme (render/kompozit hatası): kare k, k-1 ve k+1'den çok farklı ama komşular birbirine benzer
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-vf', 'scale=54:96,format=gray', '-f', 'rawvideo', '-'], capture_output=True).stdout

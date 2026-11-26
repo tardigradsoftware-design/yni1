@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, useCurrentFrame, Img, staticFile} from 'remotion';
 import {noise2D} from '@remotion/noise';
 import {C} from '../brand/tokens';
 
@@ -7,12 +7,7 @@ import {C} from '../brand/tokens';
 export const PaperBG: React.FC<{tint?: string}> = ({tint = C.paper}) => (
   <AbsoluteFill style={{background: tint}}>
     <AbsoluteFill style={{background: 'radial-gradient(ellipse 90% 55% at 50% 30%, rgba(255,255,255,0.65), transparent 70%)'}} />
-    <AbsoluteFill style={{opacity: 0.35, mixBlendMode: 'multiply'}}>
-      <svg width="100%" height="100%">
-        <filter id="paperf"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.6" numOctaves="3" seed="4" /><feColorMatrix type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.5  0 0 0 0 0.42  0 0 0 0.35 0" /></filter>
-        <rect width="100%" height="100%" filter="url(#paperf)" />
-      </svg>
-    </AbsoluteFill>
+    <AbsoluteFill style={{opacity: 0.55, mixBlendMode: 'multiply'}}><Img src={staticFile('tex/paper.png')} style={{width: '100%', height: '100%'}} /></AbsoluteFill>
   </AbsoluteFill>
 );
 
@@ -28,17 +23,24 @@ export const InkBG: React.FC<{glow?: string; glow2?: string; seed?: string}> = (
   );
 };
 
-/** Perspektif zemin ızgarası — mekân/derinlik hissi */
+/** Perspektif zemin ızgarası — 2B SVG ile hesaplanmış (CSS 3B yok) */
 export const FloorGrid: React.FC<{color?: string; speed?: number; horizon?: number; opacity?: number}> = ({color = 'rgba(243,238,228,0.18)', speed = 2, horizon = 1150, opacity = 1}) => {
   const f = useCurrentFrame();
-  const off = (f * speed) % 120;
+  const vpX = 540, depth = 770; // ufuk noktası ve zemin derinliği (px)
+  const off = ((f * speed) % 120) / 120;
+  const rows = Array.from({length: 14}).map((_, i) => {
+    const z = i + off; // 0 = uzak
+    const y = horizon + depth * Math.pow(z / 14, 2.2);
+    return <line key={'r' + i} x1={0} x2={1080} y1={y} y2={y} stroke={color} strokeWidth={2} />;
+  });
+  const cols = Array.from({length: 23}).map((_, i) => {
+    const xb = -1100 + i * 150;
+    return <line key={'c' + i} x1={vpX + (xb - vpX) * 0.08} y1={horizon} x2={xb} y2={horizon + depth} stroke={color} strokeWidth={2} />;
+  });
   return (
-    <div style={{position: 'absolute', left: -540, right: -540, top: horizon, height: 1400, perspective: 600, opacity,
-      maskImage: 'linear-gradient(180deg, transparent, black 30%)', WebkitMaskImage: 'linear-gradient(180deg, transparent, black 30%)'}}>
-      <div style={{position: 'absolute', inset: 0, transform: 'rotateX(68deg)', transformOrigin: '50% 0%',
-        backgroundImage: `linear-gradient(${color} 2px, transparent 2px), linear-gradient(90deg, ${color} 2px, transparent 2px)`,
-        backgroundSize: '120px 120px', backgroundPosition: `0 ${off}px`}} />
-    </div>
+    <svg width={1080} height={1920} style={{position: 'absolute', left: 0, top: 0, opacity, maskImage: `linear-gradient(180deg, transparent ${horizon / 19.2}%, black ${(horizon + 300) / 19.2}%)`, WebkitMaskImage: `linear-gradient(180deg, transparent ${horizon / 19.2}%, black ${(horizon + 300) / 19.2}%)`}}>
+      {rows}{cols}
+    </svg>
   );
 };
 

@@ -8,7 +8,7 @@ import {LightSweep} from '../fx';
 /** Kredi/banka kartı — markasız, temsili */
 export const BankCard: React.FC<{w?: number; label?: string; sweepAt?: number; rotY?: number; rotX?: number; color?: string}> = ({w = 640, label = 'KREDİ', sweepAt, rotY = 0, rotX = 0, color = C.ink2}) => (
   <div>
-    <div style={{position: 'relative', width: w, height: w * 0.63, borderRadius: w * 0.06, overflow: 'hidden', transform: `rotateY(${rotY}deg) rotateX(${rotX}deg)`,
+    <div style={{position: 'relative', width: w, height: w * 0.63, borderRadius: w * 0.06, overflow: 'hidden', transform: `skewY(${-rotY * 0.18}deg) scale(${Math.cos((rotY * Math.PI) / 180)}, ${Math.cos((rotX * Math.PI) / 180)})`,
       background: `linear-gradient(135deg, ${color}, #343948)`, boxShadow: '0 50px 90px rgba(0,0,0,0.45)'}}>
       <div style={{position: 'absolute', right: -w * 0.2, top: -w * 0.25, width: w * 0.8, height: w * 0.8, borderRadius: '50%', background: 'rgba(229,72,59,0.35)'}} />
       <div style={{position: 'absolute', left: w * 0.08, top: w * 0.2, width: w * 0.14, height: w * 0.1, borderRadius: 10, background: 'linear-gradient(135deg,#E8C979,#B8913E)'}} />
